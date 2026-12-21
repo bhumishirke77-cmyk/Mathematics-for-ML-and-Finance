@@ -88,28 +88,31 @@ A function is discontinuous at a point if it fails the conditions of continuity 
 
 Occurs when the left-hand and right-hand limits exist but are unequal.
 4b.Removeable Discontinuity:
+
 Occurs when the left-hand and right-hand limits are equal and finite, but the function is either undefined at that point or its actual value differs from the limit.
 The discontinuity can be removed by defining the function appropriately at that point.
 
 ex: 
  g(x)=sinx/x and h(x) =1-cosx/x ; g(0) is undefined 
 
- g(0)=sinx/x=0 =1 means at g(0)=1 the fraction is continuos at zero.
- h(0)=1-cosx/x=0 means at h(0)=0 the fraction is continuous at zero.
+    g(0)=sinx/x=0 =1 means at g(0)=1 the fraction is continuos at zero.
+    h(0)=1-cosx/x=0 means at h(0)=0 the fraction is continuous at zero.
 
 # the original functions are undefined at zero. We assign new values to remove the discontinuity.
  4c.Infinite Discontinuity:
  Occurs when function becomes unbounded near the point.
 
- lim{x->0} 1/x
+     lim{x->0} 1/x
 
- lim{x->0^+} 1/x= infinite.
+     lim{x->0^+} 1/x= infinite.
  
- lim{x->0^-} 1/x= negative infinity.
+     lim{x->0^-} 1/x= negative infinity.
 
  4d.Oscillating disContinuity:
+ 
  Occurs when a function oscillates indefinitely near a point and does not approach a single limit.
- y=sin1/x
+ 
+     y=sin1/x
   as x->0 the function moves b/w 1 and -1 which moves in back and forth direction 
   therefore, Limit doesn't exists.
 
@@ -123,7 +126,7 @@ ex:
 
     lim{x->x_0}[f(x)-f(x_0) =f'(x_0)*0=0
 
- (lim{x->0} x-x_0=0)
+    (lim{x->0} x-x_0=0)
 
 1. First, we take the derivative using the first-principle definition of differentiation.
 2. We get the difference quotient, where (f(x)-f(x_0)) is divided by (x-x_0).
@@ -139,11 +142,11 @@ ex:
  4c.Infinite Discontinuity:
  Occurs when function becomes unbounded near the point.
 
-   lim{x->0} 1/x
+    lim{x->0} 1/x
 
-   lim{x->0^+} 1/x= infinite.
+    lim{x->0^+} 1/x= infinite.
  
-   lim{x->0^-} 1/x= negative infinity.
+    lim{x->0^-} 1/x= negative infinity.
 
  4d.Oscillating Continuity:
  Occurs when a function oscillates indefinitely near a point and does not approach a single limit.
