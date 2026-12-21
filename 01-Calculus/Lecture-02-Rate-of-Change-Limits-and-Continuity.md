@@ -104,6 +104,7 @@ ex:
  lim{x->0} 1/x
 
  lim{x->0^+} 1/x= infinite.
+ 
  lim{x->0^-} 1/x= negative infinity.
 
  4d.Oscillating disContinuity:
@@ -138,10 +139,11 @@ ex:
  4c.Infinite Discontinuity:
  Occurs when function becomes unbounded near the point.
 
- lim{x->0} 1/x
+   lim{x->0} 1/x
 
- lim{x->0^+} 1/x= infinite.
- lim{x->0^-} 1/x= negative infinity.
+   lim{x->0^+} 1/x= infinite.
+ 
+   lim{x->0^-} 1/x= negative infinity.
 
  4d.Oscillating Continuity:
  Occurs when a function oscillates indefinitely near a point and does not approach a single limit.
@@ -152,6 +154,7 @@ ex:
 5.IMPORTANT THEOREM : DIFFERNETIABLITLY IMPLIES CONTINUITY
 
 "If f is differnetiatable at x_0 then f is continuous at x_0.
+
          limit{x->x_0} f(x)-f(x_0)=0
          lim{x->x_0} f(x)-f(x_0)/x-x_0 * (x-x_0)
          f'(x_0)=0  (lim{x->0} x-x_0=0)
